@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" alt="AI Device Control" width="900"></p>
+
 # AI Device Control — Sana, Free AI Agent
 
 A **free AI agent** that controls your devices by voice and text. Say
