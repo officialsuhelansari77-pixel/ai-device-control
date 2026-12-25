@@ -1,0 +1,8 @@
+{
+  "description": "Free AI voice agent to open apps, call contacts, set reminders and notes, run routines and create plans across iPhone, Android, Mac and Windows.",
+  "entry": "client/dist/index.html",
+  "name": "AI Device Control",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-device-control"
+}
