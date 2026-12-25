@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" alt="AI Device Control" width="900"></p>
+<p align="center"><img src="assets/logo-v2.svg" alt="AI Device Control" width="900"></p>
 
 # AI Device Control — Free AI Agent
 
