@@ -15,5 +15,5 @@
   <path d="M180 270v42M145 312h70" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
   <text x="340" y="185" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="url(#tx)">AI DEVICE</text>
   <text x="340" y="285" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="url(#tx)">CONTROL</text>
-  <text x="344" y="345" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" fill="#dff8ff">Sana · Free AI Agent · Voice Control</text>
+  <text x="344" y="345" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" fill="#dff8ff"> Free AI Agent · Voice Control</text>
 </svg>

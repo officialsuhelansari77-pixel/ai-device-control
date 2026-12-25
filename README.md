@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.svg" alt="AI Device Control" width="900"></p>
 
-# AI Device Control — Sana, Free AI Agent
+# AI Device Control — Free AI Agent
 
 A **free AI agent** that controls your devices by voice and text. Say
 *"Open WhatsApp"*, *"Play a song on YouTube"* or *"Call Mom"*, and it
